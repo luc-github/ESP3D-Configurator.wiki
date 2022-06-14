@@ -26,7 +26,7 @@ npm run dev
 
 will open http://localhost:8088
 
-Back end query server is localhost:8080, websocket server is localhost:81
+Back end query server is localhost:8080
 
 ### Build index.html in /build folder
 
